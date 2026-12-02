@@ -1,0 +1,33 @@
+APP NAME (Play limit 30 chars; Apple limit 30)
+Realmraid: Hero Castle Wars
+
+SHORT DESCRIPTION (Play, 80 chars)
+Train heroes, cast powers and break the enemy crown in fast castle battles.
+
+SUBTITLE (Apple, 30 chars)
+Hero castle battles
+
+FULL DESCRIPTION
+Raise your army, protect your crystal and break the enemy crown.
+
+Realmraid is a fast, colourful castle-war strategy game. Spend gold on eight heroes, each with its own power: spinning blades, volleys of arrows, shield walls, frost blasts, dragon fire, double-damage strikes, healing light and earth-shaking stomps. Upgrade them, time your rare Meteor, Heal Wave and Battle Cry powers, and counter what the enemy sends.
+
+- 8 heroes with different powers and 4 skins each
+- 6 hand-painted battlefields: meadow, dunes, frost, volcano, moonlit grove and crimson dusk
+- Day and night, rain, snow, fog and sandstorms
+- Easy, Normal and Hard computer opponents that use the same powers you do
+- 1 vs 1 on the same screen with a friend
+- Collectible hero cards that appear at random in battle, some very rare
+- Earn silver by winning and unlock skins
+- Quests and achievements, and a profile with your own game name and picture
+- Play offline
+
+KEYWORDS (Apple, 100 chars)
+strategy,castle,heroes,war,battle,fantasy,tactics,kingdom,defense,offline,pvp,tower
+
+AGE / CONTENT RATING NOTES
+Mild cartoon fantasy violence, no blood, no gambling, no real-money purchases, no user-to-user chat.
+Answer the store questionnaires truthfully; if you add ads or purchases later, update them.
+
+PRIVACY / DATA SAFETY NOTES
+Progress is stored on the device. If you enable Google sign-in: name and email. If you add ads or analytics: device identifiers and usage data.
